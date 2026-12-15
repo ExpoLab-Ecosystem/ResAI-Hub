@@ -23,7 +23,7 @@ const tools: Tool[] = [
     shortDescription: "Your intelligent gateway to ResilientDB's world. Explore consensus protocols, dive into research papers, and discover the innovations behind our database.",
     longDescription: "Nexus is an AI-powered research assistant that helps you navigate the complex world of ResilientDB. Whether you're a researcher, developer, or enthusiast, Nexus provides intelligent insights into consensus protocols, research papers, and the underlying innovations that power our high-performance blockchain database.",
     logo: "N", // Simple text-based logo
-    link: "https://nexus.resilientdb.com/",
+    link: "https://nexus.expolab.org/",
     features: [
       "AI-powered research assistance",
       "Consensus protocol exploration",
@@ -46,7 +46,7 @@ const tools: Tool[] = [
     shortDescription: "Explore your documentation like never before — ask questions, dive deep, and connect directly to the underlying code.",
     longDescription: "Beacon transforms how you interact with documentation. It's an AI-powered documentation assistant that understands your codebase, answers your questions, and provides intelligent insights directly connected to your source code. Perfect for developers who want to understand complex systems quickly.",
     logo: "B", // Simple text-based logo
-    link: "https://beacon.resilientdb.com/",
+    link: "https://beacon.expolab.org/",
     features: [
       "AI-powered documentation search",
       "Code-aware Q&A",
@@ -69,7 +69,7 @@ const tools: Tool[] = [
     shortDescription: "Forge smart contracts with AI assistance. Design, deploy, and manage blockchain contracts with intelligent suggestions and automated testing.",
     longDescription: "ContractForge is your AI-powered smart contract development platform. It combines the power of artificial intelligence with blockchain technology to help you create, deploy, and manage smart contracts more efficiently. From initial design to deployment and testing, ContractForge streamlines the entire process.",
     logo: "C", // Simple text-based logo
-    link: "https://contractforge.resilientdb.com/",
+    link: "https://contractforge.expolab.org/",
     features: [
       "AI-assisted contract design",
       "Automated testing",

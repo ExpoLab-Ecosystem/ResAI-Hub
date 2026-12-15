@@ -86,7 +86,7 @@ export function HeroSectionOne() {
           className="relative z-10 mt-6 flex flex-wrap items-center justify-center gap-3"
         >
           <a
-            href="https://nexus.resilientdb.com/"
+            href="https://nexus.expolab.org/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -95,7 +95,7 @@ export function HeroSectionOne() {
             </button>
           </a>
           <a
-            href="https://beacon.resilientdb.com/"
+            href="https://beacon.expolab.org/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -104,7 +104,7 @@ export function HeroSectionOne() {
             </button>
           </a>
           <a
-            href="https://contractforge.resilientdb.com/"
+            href="https://contractforge.expolab.org/"
             target="_blank"
             rel="noopener noreferrer"
           >

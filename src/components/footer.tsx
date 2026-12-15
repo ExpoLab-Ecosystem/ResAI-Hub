@@ -98,7 +98,7 @@ export function Footer({ className, variant = "darker-gradient", ...props }: Foo
           transition={{ duration: 0.5, delay: 0.3 }}
           className="mb-8 flex flex-wrap items-center justify-center gap-6 md:gap-10"
         >
-          <FooterLink href="https://github.com/Bismanpal-Singh/Res-AI" icon={<Github />}>
+          <FooterLink href="https://github.com/ExpoLab-Ecosystem/ResAI-Hub" icon={<Github />}>
             GitHub
           </FooterLink>
           <FooterLink href="/tools" icon={<ExternalLink />}>
@@ -107,7 +107,7 @@ export function Footer({ className, variant = "darker-gradient", ...props }: Foo
           <FooterLink href="/authors" icon={<Users />}>
             Meet the team
           </FooterLink>
-          <FooterLink href="https://expolab.resilientdb.com/" icon={<Info />}>
+          <FooterLink href="https://projects.expolab.org/" icon={<Info />}>
             About Us
           </FooterLink>
         </motion.div>

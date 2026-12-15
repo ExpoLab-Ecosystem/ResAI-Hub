@@ -46,7 +46,7 @@ const Carousel = () => {
                 </p>
 
                 <a 
-                  href="https://nexus.resilientdb.com/" 
+                  href="https://nexus.expolab.org/"
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 rounded-lg text-white hover:text-white font-semibold shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl w-fit text-lg inline-block"
@@ -94,7 +94,7 @@ const Carousel = () => {
               With Beacon, explore your documentation like never before — ask questions, dive deep, and connect directly to the underlying code.
               </p>
               <a 
-                href="https://beacon.resilientdb.com/" 
+                href="https://beacon.expolab.org/"
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-gradient-to-r from-indigo-600 to-cyan-600 hover:from-indigo-700 hover:to-cyan-700 rounded-lg text-white hover:text-white font-semibold shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl w-fit text-lg inline-block"
@@ -125,7 +125,7 @@ const Carousel = () => {
               Forge smart contracts with AI assistance. Design, deploy, and manage blockchain contracts with intelligent suggestions and automated testing.
               </p>
               <a 
-                href="https://contractforge.resilientdb.com/" 
+                href="https://contractforge.expolab.org/"
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 rounded-lg text-white hover:text-white font-semibold shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl w-fit text-lg inline-block"
